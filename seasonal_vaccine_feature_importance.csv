@@ -1,0 +1,111 @@
+Feature,Importance
+num__doctor_recc_seasonal,0.10802266
+num__opinion_seas_vacc_effective,0.10054166
+num__opinion_seas_risk,0.049183685
+cat__age_group_65+ Years,0.036070462
+cat__age_group_18 - 34 Years,0.030505706
+cat__employment_occupation_dcjcmpih,0.023031725
+num__health_worker,0.022183063
+cat__employment_industry_haxffmxo,0.02076893
+num__health_insurance,0.016551081
+cat__income_poverty_Below Poverty,0.01449621
+cat__age_group_55 - 64 Years,0.013304285
+num__opinion_seas_sick_from_vacc,0.01266896
+cat__rent_or_own_Rent,0.012035863
+cat__employment_occupation_cmhcxjea,0.010745686
+num__h1n1_knowledge,0.010548001
+cat__rent_or_own_Own,0.010352467
+"cat__income_poverty_> $75,000",0.009737433
+cat__education_< 12 Years,0.009089903
+cat__race_White,0.009064566
+cat__education_College Graduate,0.009013086
+num__has_children,0.008790708
+cat__race_Hispanic,0.008670871
+num__doctor_recommendation_score,0.008663677
+cat__employment_industry_fcxhlnwr,0.00813471
+cat__employment_industry_rucpziij,0.0079510985
+num__chronic_med_condition,0.007946301
+cat__race_Black,0.00784337
+cat__age_group_35 - 44 Years,0.007548725
+num__behavioral_touch_face,0.007512319
+num__household_children,0.0074419924
+cat__employment_industry_arjwrbjb,0.0072248443
+cat__employment_occupation_qxajmpny,0.0070022405
+cat__employment_industry_mfikgejo,0.0068990984
+cat__employment_industry_xicduogh,0.0067357337
+cat__employment_industry_xqicxuve,0.0066420934
+num__opinion_h1n1_risk,0.0066411006
+cat__employment_occupation_uqqtjvyb,0.00660167
+num__opinion_h1n1_vacc_effective,0.006481911
+cat__employment_status_Unemployed,0.006359101
+num__doctor_recc_h1n1,0.0062719635
+num__opinion_h1n1_sick_from_vacc,0.006132332
+cat__employment_industry_wxleyezf,0.0059007956
+num__h1n1_concern,0.0058207186
+cat__employment_industry_vjjrobsf,0.0057977284
+cat__race_Other or Multiple,0.0056825844
+cat__employment_occupation_hfxkjkmi,0.005666104
+num__household_size,0.0056632566
+cat__employment_occupation_emcorrxb,0.005657242
+cat__hhs_geo_region_mlyzmhmf,0.005654319
+cat__employment_industry_msuufmds,0.0055993292
+cat__employment_occupation_ukymxvdu,0.0055291173
+num__behavioral_antiviral_meds,0.0055259736
+num__vaccine_opinion_score,0.005423742
+cat__marital_status_Not Married,0.005418024
+cat__hhs_geo_region_lrircsnp,0.0053915973
+cat__sex_Female,0.0052873204
+cat__hhs_geo_region_atmpeygn,0.0051608984
+cat__hhs_geo_region_fpwskwrf,0.0051441034
+cat__employment_occupation_xtkaffoo,0.0051316046
+cat__employment_industry_cfqqtusy,0.005128912
+num__behavioral_face_mask,0.0050719855
+cat__employment_status_Employed,0.005070531
+num__behavioral_wash_hands,0.005050537
+cat__hhs_geo_region_kbazzjca,0.0050017443
+cat__employment_industry_saaquncn,0.0049946033
+cat__hhs_geo_region_bhuqouqj,0.0049944264
+cat__employment_industry_atmlpfrs,0.0049786097
+cat__employment_occupation_dlvbwzss,0.0049579544
+num__behavioral_protection_score,0.004939786
+cat__employment_industry_mcubkhph,0.0049191345
+num__behavioral_large_gatherings,0.00490204
+num__child_under_6_months,0.004891214
+cat__hhs_geo_region_oxchjgsf,0.0048887366
+cat__age_group_45 - 54 Years,0.004843114
+num__behavioral_outside_home,0.004832331
+cat__hhs_geo_region_qufhixun,0.004820471
+cat__hhs_geo_region_lzgpxyit,0.0048151184
+cat__employment_occupation_xgwztkwe,0.0047509247
+cat__employment_occupation_mxkfnird,0.004734931
+cat__education_12 Years,0.0047341436
+cat__employment_industry_ldnlellj,0.004731536
+cat__employment_occupation_tfqavkke,0.004726525
+"cat__census_msa_MSA, Not Principle  City",0.0047226087
+cat__education_Some College,0.0047197933
+cat__hhs_geo_region_dqpwygqj,0.0046367305
+num__household_adults,0.004615256
+cat__employment_occupation_xqwwgdyp,0.004578494
+cat__employment_status_Not in Labor Force,0.004571961
+cat__employment_occupation_kldqjyjy,0.0045621977
+num__behavioral_avoidance,0.0045525194
+cat__sex_Male,0.004480329
+cat__census_msa_Non-MSA,0.004445824
+cat__employment_occupation_rcertsgn,0.0043511717
+cat__marital_status_Married,0.004343596
+"cat__income_poverty_<= $75,000, Above Poverty",0.004262261
+cat__employment_occupation_haliazsg,0.004245552
+"cat__census_msa_MSA, Principle City",0.004218511
+cat__employment_occupation_xzmlyyjv,0.00400052
+cat__employment_occupation_oijqvulv,0.0037978808
+cat__employment_industry_pxcmvdjn,0.0037874847
+cat__employment_occupation_pvmttkik,0.0036320405
+cat__employment_occupation_vlluhbov,0.003613881
+cat__employment_industry_nduyfdeo,0.0035775702
+cat__employment_occupation_ccgxvspp,0.0035236564
+cat__employment_occupation_hodpvpew,0.0033754483
+cat__employment_occupation_bxpfxfdn,0.0032799446
+cat__employment_industry_wlfvacwt,0.0032370298
+cat__employment_industry_dotnnunm,0.003222812
+cat__employment_industry_qnlwzans,0.0
+cat__employment_industry_phxvnwax,0.0

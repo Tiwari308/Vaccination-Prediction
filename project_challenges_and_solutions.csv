@@ -1,0 +1,8 @@
+Challenge,Solution
+Missing values,Used median imputation for numerical features and mode imputation for categorical features.
+Categorical variables,Applied One-Hot Encoding to convert categorical variables into numerical features.
+Different feature scales,Applied StandardScaler to numerical features.
+Imbalanced target classes,"Used ROC-AUC, precision, recall, F1-score and classification threshold analysis."
+Selecting the best algorithm,"Compared Logistic Regression, Random Forest, Extra Trees, XGBoost and LightGBM."
+Model performance optimization,Used RandomizedSearchCV with 3-fold cross-validation for XGBoost tuning.
+Interpreting model predictions,Analyzed feature importance and incorrect predictions.

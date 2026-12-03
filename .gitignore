@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pyc
+
+# Original dataset files
+Data/
+VaccinePred.zip
+
+# Temporary files
+*.log
